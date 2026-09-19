@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
 *.pyo
-.env
 venv/
 .venv/
 *.db
@@ -11,3 +10,5 @@ venv/
 dist/
 build/
 .ml_models/*.joblib
+config.bat
+node_modules
